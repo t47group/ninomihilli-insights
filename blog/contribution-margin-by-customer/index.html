@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contribution margin by customer: finding the accounts that quietly cost you money — Nino Mihilli</title>
+<meta name="description" content="A step-by-step method to calculate contribution margin by customer, rank your accounts, and decide which ones to reprice, restructure, or let go." />
+<link rel="canonical" href="https://insights.ninomihilli.com/blog/contribution-margin-by-customer/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Contribution margin by customer: finding the accounts that quietly cost you money — Nino Mihilli" />
+<meta property="og:description" content="A step-by-step method to calculate contribution margin by customer, rank your accounts, and decide which ones to reprice, restructure, or let go." />
+<meta property="og:url" content="https://insights.ninomihilli.com/blog/contribution-margin-by-customer/" />
+<meta property="og:site_name" content="Nino Mihilli" />
+<meta property="og:image" content="https://insights.ninomihilli.com/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://insights.ninomihilli.com/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="twitter:title" content="Contribution margin by customer: finding the accounts that quietly cost you money — Nino Mihilli" />
+<meta name="twitter:description" content="A step-by-step method to calculate contribution margin by customer, rank your accounts, and decide which ones to reprice, restructure, or let go." />
+<link rel="alternate" type="application/rss+xml" title="Nino Mihilli — Insights" href="https://insights.ninomihilli.com/rss.xml" />
+<style>:root{--bg:#08090D;--bg2:#0C0E14;--ink:#EDEEF2;--muted:#9CA0AD;--faint:#61656F;--line:#20232E;--card:rgba(255,255,255,.03);--accent:#5B7CFA;--accent2:#7B9CFF;--prose:#C9CCD6;--serif:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+background-image:radial-gradient(900px 520px at 82% -12%, rgba(91,124,250,.16), transparent 62%),radial-gradient(760px 520px at -5% 8%, rgba(210,166,75,.06), transparent 58%);background-attachment:fixed}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 26px}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(8,9,13,.78);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:1120px;margin:0 auto;padding:0 26px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px;font-size:17px}
+.logo{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:15px;color:#ffffff;background:linear-gradient(135deg,#7B9CFF,#5B7CFA);box-shadow:0 10px 30px rgba(91,124,250,.35)}
+.brand small{display:block;color:var(--muted);font-weight:600;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;margin-top:2px}
+nav.links{display:flex;gap:28px;align-items:center}
+nav.links a{color:var(--muted);font-size:14.5px;font-weight:600;transition:color .15s}
+nav.links a:hover{color:var(--ink)}
+nav.links a.on{color:var(--ink)}
+nav.links a.btn,nav.links a.btn:hover{color:#ffffff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;background:linear-gradient(135deg,#7B9CFF,#5B7CFA);color:#ffffff;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(91,124,250,.35)}
+@media(max-width:760px){nav.links a:not(.btn){display:none}}
+.phead{padding:74px 0 34px;border-bottom:1px solid var(--line)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);margin-bottom:18px;display:block}
+h1{font-family:var(--serif);font-size:clamp(30px,5vw,48px);line-height:1.1;font-weight:700;letter-spacing:-.5px;margin-bottom:18px}
+.meta{color:var(--faint);font-size:13.5px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.meta .dot{opacity:.5}
+article{padding:38px 0 20px;font-size:17px}
+article p{margin-bottom:22px;color:var(--prose)}
+article h2{font-family:var(--serif);font-size:clamp(22px,3.4vw,29px);font-weight:700;letter-spacing:-.3px;margin:42px 0 16px}
+article h3{font-size:19px;font-weight:800;margin:30px 0 12px}
+article ul,article ol{margin:0 0 22px 22px;color:var(--prose)}
+article li{margin-bottom:9px}
+article a{color:var(--accent2);border-bottom:1px solid var(--line)}
+article a:hover{border-bottom-color:var(--accent2)}
+article blockquote{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin:0 0 22px;color:var(--muted);font-style:italic}
+article code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:2px 6px;font-size:14.5px}
+article hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+article strong{color:var(--ink)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 0}
+.tag{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card)}
+.bio{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:38px 0 0}
+.bio .av{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:#ffffff;background:linear-gradient(135deg,#7B9CFF,#5B7CFA)}
+.bio b{font-size:15px}
+.bio p{color:var(--muted);font-size:14px;margin:5px 0 0}
+.bio a{color:var(--accent2)}
+.postlist{padding:14px 0 40px}
+.item{display:block;border-bottom:1px solid var(--line);padding:26px 0;transition:opacity .15s}
+.item:hover{opacity:.82}
+.item .d{font-size:12.5px;color:var(--faint);letter-spacing:.4px;margin-bottom:9px}
+.item h2{font-family:var(--serif);font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-.3px;margin-bottom:9px}
+.item p{color:var(--muted);font-size:15px}
+.item .more{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:700;color:var(--accent2)}
+.cta{text-align:center;background:linear-gradient(180deg,rgba(91,124,250,.10),transparent);border:1px solid var(--line);border-radius:22px;padding:46px 28px;margin:46px 0}
+.cta h2{font-family:var(--serif);font-size:clamp(23px,3.6vw,31px);font-weight:700;margin-bottom:11px}
+.cta p{color:var(--muted);max-width:52ch;margin:0 auto 22px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:32px 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--faint);font-size:13.5px;max-width:1120px;margin:0 auto;padding:0 26px}
+.foot a{color:var(--muted)} .foot a:hover{color:var(--ink)}
+.backlink{display:inline-block;margin:26px 0 0;font-size:14px;color:var(--muted);font-weight:600}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Contribution margin by customer: finding the accounts that quietly cost you money", "description": "A step-by-step method to calculate contribution margin by customer, rank your accounts, and decide which ones to reprice, restructure, or let go.", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "url": "https://insights.ninomihilli.com/blog/contribution-margin-by-customer/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://insights.ninomihilli.com/blog/contribution-margin-by-customer/"}, "author": {"@type": "Person", "@id": "https://www.ninomihilli.com/#person", "name": "Nino Mihilli", "url": "https://www.ninomihilli.com", "jobTitle": "Founder, T47 Group", "sameAs": ["https://www.ninomihilli.com/", "https://www.linkedin.com/in/ninomihilli", "https://www.instagram.com/ninomihilli/", "https://www.facebook.com/ninomihilli/", "https://www.facebook.com/ninomihilli10/", "https://x.com/NinoMihilli", "https://medium.com/@nino.mihilli_12552", "https://www.amazon.com/stores/author/B005E3OCH0", "https://about.me/ninomihilli", "https://500px.com/ninomihillientrepreur", "https://theorg.com/org/front-line-all-temps-llc/person/nino-mihilli", "https://krocphoenix.org/kroc-phoenix/advisory-board-members/", "https://t47group.com/", "https://xsatorilabs.net/", "https://nmwwd.org/", "https://www.flatstaffing.com/", "https://www.youtube.com/@ninomihilli", "https://ninomihilli.substack.com/"], "memberOf": {"@type": "OrganizationRole", "roleName": "Advisory Council Vice-Chairperson", "memberOf": {"@type": "Organization", "name": "The Salvation Army Kroc Center Phoenix", "url": "https://krocphoenix.org/"}}}, "publisher": {"@type": "Organization", "@id": "https://insights.ninomihilli.com/#org", "name": "Nino Mihilli", "url": "https://insights.ninomihilli.com/", "logo": "https://insights.ninomihilli.com/apple-touch-icon.png", "founder": {"@type": "Person", "@id": "https://www.ninomihilli.com/#person", "name": "Nino Mihilli", "url": "https://www.ninomihilli.com", "jobTitle": "Founder, T47 Group", "sameAs": ["https://www.ninomihilli.com/", "https://www.linkedin.com/in/ninomihilli", "https://www.instagram.com/ninomihilli/", "https://www.facebook.com/ninomihilli/", "https://www.facebook.com/ninomihilli10/", "https://x.com/NinoMihilli", "https://medium.com/@nino.mihilli_12552", "https://www.amazon.com/stores/author/B005E3OCH0", "https://about.me/ninomihilli", "https://500px.com/ninomihillientrepreur", "https://theorg.com/org/front-line-all-temps-llc/person/nino-mihilli", "https://krocphoenix.org/kroc-phoenix/advisory-board-members/", "https://t47group.com/", "https://xsatorilabs.net/", "https://nmwwd.org/", "https://www.flatstaffing.com/", "https://www.youtube.com/@ninomihilli", "https://ninomihilli.substack.com/"], "memberOf": {"@type": "OrganizationRole", "roleName": "Advisory Council Vice-Chairperson", "memberOf": {"@type": "Organization", "name": "The Salvation Army Kroc Center Phoenix", "url": "https://krocphoenix.org/"}}}}, "keywords": "Profitability, Customers, Financial Strategy", "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insights.ninomihilli.com/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insights.ninomihilli.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Contribution margin by customer: finding the accounts that quietly cost you money", "item": "https://insights.ninomihilli.com/blog/contribution-margin-by-customer/"}]}]}</script>
+</head>
+<body>
+<header><div class="nav">
+  <a class="brand" href="https://www.ninomihilli.com/">
+    <div class="logo">NM</div>
+    <div>Nino Mihilli <small>Insights</small></div>
+  </a>
+  <nav class="links">
+    <a href="https://www.ninomihilli.com/">Home</a><a href="https://www.ninomihilli.com/#about">About</a><a href="https://www.ninomihilli.com/#ventures">Ventures</a><a href="https://www.ninomihilli.com/blog">Blog</a>
+    <a class="on" href="https://insights.ninomihilli.com/blog/">Insights</a>
+    <a class="btn" href="https://calendly.com/ninomihilli">Book a Strategy Hour</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap phead">
+  <span class="kicker">Profitability</span>
+  <h1>Contribution margin by customer: finding the accounts that quietly cost you money</h1>
+  <div class="meta"><span>Nino Mihilli</span><span class="dot">·</span>
+  <time datetime="2026-12-09">December 9, 2026</time>
+  <span class="dot">·</span><span>4 min read</span></div>
+</div>
+<div class="wrap"><article><p>Every business has a customer it is proud of that is quietly losing it money.</p>
+<p>It is usually a big name, a long relationship, or the account that keeps the crew busy. Revenue looks great on the top line. But once you count the discounts, the extra service hours, the rush orders, the slow payments and the account manager who spends half her week on them, there may be very little left. Sometimes there is less than nothing.</p>
+<p>Your P&amp;L will not show you this. It adds every customer together. To see which accounts are actually paying for your business, you need contribution margin by customer.</p>
+<h2>What contribution margin means</h2>
+<p>Contribution margin is what is left from a customer's revenue after you subtract the costs that exist because of that customer. It is the amount each account contributes toward your fixed overhead and, after that, your profit.</p>
+<p>The formula is simple:</p>
+<p><strong>Customer revenue - variable costs - directly attributable costs = customer contribution</strong></p>
+<ul><li><strong>Variable costs</strong> rise and fall with the work: materials, direct labor, freight, merchant fees, commissions</li><li><strong>Directly attributable costs</strong> are the ones you would not have if this customer left: a dedicated account manager's time, special software, extra travel, custom packaging, a reserved crew</li></ul>
+<p>What you leave out matters just as much. Rent, your own salary, the accounting system and general marketing stay in overhead. Spreading them across customers by revenue only hides the real differences between accounts.</p>
+<h2>Step 1: Pull twelve months of revenue by customer</h2>
+<p>Start with net revenue for each customer over the last twelve months: invoiced amounts minus credits, discounts, rebates and write-offs. If a customer always gets a "courtesy" credit, that is part of their price.</p>
+<p>Twelve months smooths out seasonal swings. If your business changed a lot this year, use the most recent six and note it.</p>
+<h2>Step 2: Assign variable costs</h2>
+<p>For each customer, add up the direct costs of serving them. Most accounting systems can do this if jobs or projects are tagged by customer. If yours are not, use a reasonable estimate from your job costing or time records, and write down how you estimated so you can improve it next year.</p>
+<p>Look carefully at labor. Overtime, weekend premiums and rework often land on the same few customers.</p>
+<h2>Step 3: Add the costs that hide in overhead</h2>
+<p>This is where the surprises live. Ask your team:</p>
+<ul><li>Which customers generate the most support calls, change orders or complaints?</li><li>Who requires special reporting, portals, or compliance paperwork?</li><li>Who pays late, so we carry their receivables longer?</li><li>Who needs rush service on a regular basis?</li></ul>
+<p>Put a reasonable cost on the big ones. Estimating the time is fine. The goal is directional accuracy, not audit-ready precision.</p>
+<h2>Step 4: Calculate and rank</h2>
+<p>Now calculate each customer's contribution in dollars and as a percentage of their revenue. Then sort the list from highest contribution percentage to lowest.</p>
+<p>Here is a simple example with <strong>hypothetical numbers</strong>, for illustration only:</p>
+<ul><li><strong>Customer A:</strong> $400,000 revenue - $260,000 variable costs - $20,000 attributable costs = <strong>$120,000 contribution (30%)</strong></li><li><strong>Customer B:</strong> $250,000 revenue - $150,000 variable costs - $10,000 attributable costs = <strong>$90,000 contribution (36%)</strong></li><li><strong>Customer C:</strong> $600,000 revenue - $480,000 variable costs - $95,000 attributable costs = <strong>$25,000 contribution (about 4%)</strong></li><li><strong>Customer D:</strong> $90,000 revenue - $70,000 variable costs - $28,000 attributable costs = <strong>a loss of $8,000 (about -9%)</strong></li></ul>
+<p>Customer C is the biggest account, and it contributes the least margin of the three profitable ones. Customer D costs money to serve. If you only looked at revenue, you would protect C at all costs and probably not think about D at all.</p>
+<h2>Step 5: Sort customers into four groups</h2>
+<p>Once ranked, most accounts fall into one of four buckets:</p>
+<ol><li><strong>Protect.</strong> High contribution, healthy relationship. Give these customers your best people and your fastest response.</li><li><strong>Grow.</strong> Good margin but small. Look for more work with them.</li><li><strong>Fix.</strong> Large but thin. These are the accounts worth a structured conversation.</li><li><strong>Decide.</strong> Small and negative. These need a clear plan or a respectful exit.</li></ol>
+<h2>Step 6: Fix the thin accounts before you fire anyone</h2>
+<p>Most low-margin customers can be improved. Your options:</p>
+<ul><li><strong>Reprice.</strong> If your price has not moved in years while your costs have, start there. Explain the change plainly and give notice.</li><li><strong>Restructure the service.</strong> Separate the standard offering from the extras, and charge for rush work, special reporting, or after-hours service.</li><li><strong>Change the terms.</strong> Shorter payment terms, deposits, or minimum order sizes can turn a weak account into a decent one.</li><li><strong>Change how you serve them.</strong> A different crew, process, or delivery schedule may lower your cost without changing anything the customer cares about.</li></ul>
+<p>Only after you have tried those does it make sense to consider letting an account go. When you do, do it with notice and grace. Help them transition. People remember how you leave.</p>
+<h2>Watch the concentration trap</h2>
+<p>If your thinnest account is also your largest, be careful. Losing it could hurt more than keeping it. That is a <a href="https://insights.ninomihilli.com/blog/customer-concentration-risk/">customer concentration</a> problem, and it is worth solving deliberately rather than all at once.</p>
+<h2>Make it a yearly habit</h2>
+<p>Contribution margin by customer is a natural part of your year-end review and pricing decisions for the new year. Run it once a year at minimum. Once you can see which customers truly fund your business, decisions about pricing, staffing and sales focus get much easier.</p>
+<h2>Serving everyone well</h2>
+<p>Knowing your numbers by customer is not about squeezing people. It is about being honest with yourself so you can serve every customer sustainably. A business that loses money on its biggest account eventually lets everyone down, including that account. Pricing fairly, for the value you actually deliver, is how you keep your promises to customers and your team for the long run.</p>
+<p>If you want help building your first customer profitability analysis, <a href="https://calendly.com/ninomihilli">book an Executive Strategy Hour</a>.</p></article>
+<div class="tags"><span class="tag">Profitability</span><span class="tag">Customers</span><span class="tag">Financial Strategy</span></div>
+<div class="bio"><div class="av">NM</div>
+        <div><b>Nino Mihilli</b><p>Founder and operator from Phoenix, Arizona. Twenty years building and scaling businesses across staffing, telecom, insurance and software. Vice-Chairperson of the Salvation Army Kroc Center Phoenix advisory council. <a href="https://www.ninomihilli.com">www.ninomihilli.com</a></p></div></div>
+<div class="cta"><h2>Want a second set of eyes on your business?</h2><p>Book an Executive Strategy Hour: one focused hour on scaling, operations, cash flow, deals or technology, with written follow-up and action items.</p>
+      <a class="btn" href="https://calendly.com/ninomihilli">Book a Strategy Hour</a></div>
+      <a class="backlink" href="https://insights.ninomihilli.com/blog/">← All insights</a></div>
+</main>
+<footer><div class="foot">
+  <div>© 2026 Nino Mihilli · T47 Group · Phoenix, AZ</div>
+  <div><a href="https://www.ninomihilli.com/">ninomihilli.com</a> · <a href="https://calendly.com/ninomihilli">Strategy Hour</a> · <a href="https://t47group.com/">T47 Group</a> · <a href="https://www.linkedin.com/in/ninomihilli/">LinkedIn</a></div>
+</div></footer>
+</body>
+</html>
