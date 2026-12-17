@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Segregation of duties on a small team: fraud controls that fit a 10-person company — Nino Mihilli</title>
+<meta name="description" content="Practical fraud controls for small businesses: how to split approving, recording and reconciling on a small team, plus owner review, positive pay and dual approval." />
+<link rel="canonical" href="https://insights.ninomihilli.com/blog/segregation-of-duties-small-team/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Segregation of duties on a small team: fraud controls that fit a 10-person company — Nino Mihilli" />
+<meta property="og:description" content="Practical fraud controls for small businesses: how to split approving, recording and reconciling on a small team, plus owner review, positive pay and dual approval." />
+<meta property="og:url" content="https://insights.ninomihilli.com/blog/segregation-of-duties-small-team/" />
+<meta property="og:site_name" content="Nino Mihilli" />
+<meta property="og:image" content="https://insights.ninomihilli.com/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://insights.ninomihilli.com/og-image.png" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="twitter:title" content="Segregation of duties on a small team: fraud controls that fit a 10-person company — Nino Mihilli" />
+<meta name="twitter:description" content="Practical fraud controls for small businesses: how to split approving, recording and reconciling on a small team, plus owner review, positive pay and dual approval." />
+<link rel="alternate" type="application/rss+xml" title="Nino Mihilli — Insights" href="https://insights.ninomihilli.com/rss.xml" />
+<style>:root{--bg:#08090D;--bg2:#0C0E14;--ink:#EDEEF2;--muted:#9CA0AD;--faint:#61656F;--line:#20232E;--card:rgba(255,255,255,.03);--accent:#5B7CFA;--accent2:#7B9CFF;--prose:#C9CCD6;--serif:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+background-image:radial-gradient(900px 520px at 82% -12%, rgba(91,124,250,.16), transparent 62%),radial-gradient(760px 520px at -5% 8%, rgba(210,166,75,.06), transparent 58%);background-attachment:fixed}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 26px}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(8,9,13,.78);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:1120px;margin:0 auto;padding:0 26px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px;font-size:17px}
+.logo{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:15px;color:#ffffff;background:linear-gradient(135deg,#7B9CFF,#5B7CFA);box-shadow:0 10px 30px rgba(91,124,250,.35)}
+.brand small{display:block;color:var(--muted);font-weight:600;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;margin-top:2px}
+nav.links{display:flex;gap:28px;align-items:center}
+nav.links a{color:var(--muted);font-size:14.5px;font-weight:600;transition:color .15s}
+nav.links a:hover{color:var(--ink)}
+nav.links a.on{color:var(--ink)}
+nav.links a.btn,nav.links a.btn:hover{color:#ffffff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;background:linear-gradient(135deg,#7B9CFF,#5B7CFA);color:#ffffff;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(91,124,250,.35)}
+@media(max-width:760px){nav.links a:not(.btn){display:none}}
+.phead{padding:74px 0 34px;border-bottom:1px solid var(--line)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);margin-bottom:18px;display:block}
+h1{font-family:var(--serif);font-size:clamp(30px,5vw,48px);line-height:1.1;font-weight:700;letter-spacing:-.5px;margin-bottom:18px}
+.meta{color:var(--faint);font-size:13.5px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.meta .dot{opacity:.5}
+article{padding:38px 0 20px;font-size:17px}
+article p{margin-bottom:22px;color:var(--prose)}
+article h2{font-family:var(--serif);font-size:clamp(22px,3.4vw,29px);font-weight:700;letter-spacing:-.3px;margin:42px 0 16px}
+article h3{font-size:19px;font-weight:800;margin:30px 0 12px}
+article ul,article ol{margin:0 0 22px 22px;color:var(--prose)}
+article li{margin-bottom:9px}
+article a{color:var(--accent2);border-bottom:1px solid var(--line)}
+article a:hover{border-bottom-color:var(--accent2)}
+article blockquote{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin:0 0 22px;color:var(--muted);font-style:italic}
+article code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:2px 6px;font-size:14.5px}
+article hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+article strong{color:var(--ink)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 0}
+.tag{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card)}
+.bio{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:38px 0 0}
+.bio .av{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:#ffffff;background:linear-gradient(135deg,#7B9CFF,#5B7CFA)}
+.bio b{font-size:15px}
+.bio p{color:var(--muted);font-size:14px;margin:5px 0 0}
+.bio a{color:var(--accent2)}
+.postlist{padding:14px 0 40px}
+.item{display:block;border-bottom:1px solid var(--line);padding:26px 0;transition:opacity .15s}
+.item:hover{opacity:.82}
+.item .d{font-size:12.5px;color:var(--faint);letter-spacing:.4px;margin-bottom:9px}
+.item h2{font-family:var(--serif);font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-.3px;margin-bottom:9px}
+.item p{color:var(--muted);font-size:15px}
+.item .more{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:700;color:var(--accent2)}
+.cta{text-align:center;background:linear-gradient(180deg,rgba(91,124,250,.10),transparent);border:1px solid var(--line);border-radius:22px;padding:46px 28px;margin:46px 0}
+.cta h2{font-family:var(--serif);font-size:clamp(23px,3.6vw,31px);font-weight:700;margin-bottom:11px}
+.cta p{color:var(--muted);max-width:52ch;margin:0 auto 22px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:32px 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--faint);font-size:13.5px;max-width:1120px;margin:0 auto;padding:0 26px}
+.foot a{color:var(--muted)} .foot a:hover{color:var(--ink)}
+.backlink{display:inline-block;margin:26px 0 0;font-size:14px;color:var(--muted);font-weight:600}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Segregation of duties on a small team: fraud controls that fit a 10-person company", "description": "Practical fraud controls for small businesses: how to split approving, recording and reconciling on a small team, plus owner review, positive pay and dual approval.", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "url": "https://insights.ninomihilli.com/blog/segregation-of-duties-small-team/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://insights.ninomihilli.com/blog/segregation-of-duties-small-team/"}, "author": {"@type": "Person", "@id": "https://www.ninomihilli.com/#person", "name": "Nino Mihilli", "url": "https://www.ninomihilli.com", "jobTitle": "Founder, T47 Group", "sameAs": ["https://www.ninomihilli.com/", "https://www.linkedin.com/in/ninomihilli", "https://www.instagram.com/ninomihilli/", "https://www.facebook.com/ninomihilli/", "https://www.facebook.com/ninomihilli10/", "https://x.com/NinoMihilli", "https://medium.com/@nino.mihilli_12552", "https://www.amazon.com/stores/author/B005E3OCH0", "https://about.me/ninomihilli", "https://500px.com/ninomihillientrepreur", "https://theorg.com/org/front-line-all-temps-llc/person/nino-mihilli", "https://krocphoenix.org/kroc-phoenix/advisory-board-members/", "https://t47group.com/", "https://xsatorilabs.net/", "https://nmwwd.org/", "https://www.flatstaffing.com/", "https://www.youtube.com/@ninomihilli", "https://ninomihilli.substack.com/"], "memberOf": {"@type": "OrganizationRole", "roleName": "Advisory Council Vice-Chairperson", "memberOf": {"@type": "Organization", "name": "The Salvation Army Kroc Center Phoenix", "url": "https://krocphoenix.org/"}}}, "publisher": {"@type": "Organization", "@id": "https://insights.ninomihilli.com/#org", "name": "Nino Mihilli", "url": "https://insights.ninomihilli.com/", "logo": "https://insights.ninomihilli.com/apple-touch-icon.png", "founder": {"@type": "Person", "@id": "https://www.ninomihilli.com/#person", "name": "Nino Mihilli", "url": "https://www.ninomihilli.com", "jobTitle": "Founder, T47 Group", "sameAs": ["https://www.ninomihilli.com/", "https://www.linkedin.com/in/ninomihilli", "https://www.instagram.com/ninomihilli/", "https://www.facebook.com/ninomihilli/", "https://www.facebook.com/ninomihilli10/", "https://x.com/NinoMihilli", "https://medium.com/@nino.mihilli_12552", "https://www.amazon.com/stores/author/B005E3OCH0", "https://about.me/ninomihilli", "https://500px.com/ninomihillientrepreur", "https://theorg.com/org/front-line-all-temps-llc/person/nino-mihilli", "https://krocphoenix.org/kroc-phoenix/advisory-board-members/", "https://t47group.com/", "https://xsatorilabs.net/", "https://nmwwd.org/", "https://www.flatstaffing.com/", "https://www.youtube.com/@ninomihilli", "https://ninomihilli.substack.com/"], "memberOf": {"@type": "OrganizationRole", "roleName": "Advisory Council Vice-Chairperson", "memberOf": {"@type": "Organization", "name": "The Salvation Army Kroc Center Phoenix", "url": "https://krocphoenix.org/"}}}}, "keywords": "Internal Controls, Fraud Prevention, Risk Management", "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insights.ninomihilli.com/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insights.ninomihilli.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Segregation of duties on a small team: fraud controls that fit a 10-person company", "item": "https://insights.ninomihilli.com/blog/segregation-of-duties-small-team/"}]}]}</script>
+</head>
+<body>
+<header><div class="nav">
+  <a class="brand" href="https://www.ninomihilli.com/">
+    <div class="logo">NM</div>
+    <div>Nino Mihilli <small>Insights</small></div>
+  </a>
+  <nav class="links">
+    <a href="https://www.ninomihilli.com/">Home</a><a href="https://www.ninomihilli.com/#about">About</a><a href="https://www.ninomihilli.com/#ventures">Ventures</a><a href="https://www.ninomihilli.com/blog">Blog</a>
+    <a class="on" href="https://insights.ninomihilli.com/blog/">Insights</a>
+    <a class="btn" href="https://calendly.com/ninomihilli">Book a Strategy Hour</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap phead">
+  <span class="kicker">Risk</span>
+  <h1>Segregation of duties on a small team: fraud controls that fit a 10-person company</h1>
+  <div class="meta"><span>Nino Mihilli</span><span class="dot">·</span>
+  <time datetime="2026-12-17">December 17, 2026</time>
+  <span class="dot">·</span><span>5 min read</span></div>
+</div>
+<div class="wrap"><article><p>Most owners I talk to trust their people. That is a good thing. You cannot build a healthy company if you assume everyone is stealing from you.</p>
+<p>But trust is not a control. The fraud cases that hurt small businesses most are rarely committed by strangers. They are committed by someone inside, often someone who has been there for years and handles the money because no one else has time to.</p>
+<p>The answer is not suspicion. It is a few simple structures that make fraud harder to commit and quicker to catch, and that protect honest employees from ever being questioned.</p>
+<h2>What the research says</h2>
+<p>The Association of Certified Fraud Examiners (ACFE) publishes a study of occupational fraud every two years, built from cases investigated by Certified Fraud Examiners. Its most recent edition, <em>Occupational Fraud 2026: A Report to the Nations</em>, examined 2,402 cases from 143 countries, with total losses of more than $3.4 billion.</p>
+<p>According to the ACFE:</p>
+<ul><li>The median loss per case was $104,000.</li><li>Smaller businesses experienced the highest median losses of any organization size.</li><li>A typical fraud lasted 12 months before it was detected.</li><li>43% of frauds were detected after a tip, and more than half of those tips came from employees.</li></ul>
+<p>The prior edition, the 2024 report, found a similar picture: a typical case ran about 12 months before detection.</p>
+<p>The ACFE's 2022 report also looked at why frauds happened. The most common primary weakness, cited in 29% of cases, was a lack of internal controls. That same report found that even the most common anti-fraud controls, external audits and a formal code of conduct, were in place at only 53% of small businesses, compared with roughly 90% of larger organizations.</p>
+<p>The takeaway for a small company is simple. You are not too small to be a target. You are more likely to be missing the controls that catch it.</p>
+<h2>The core idea: no one person controls a transaction end to end</h2>
+<p>Segregation of duties means splitting a financial process so that one person cannot both commit and conceal an error or theft. For most transactions, there are three roles:</p>
+<ol><li><strong>Approve:</strong> authorize the payment, purchase, or payroll change.</li><li><strong>Record:</strong> enter it in the accounting system.</li><li><strong>Reconcile:</strong> compare the books to the bank and investigate differences.</li></ol>
+<p>When the same person does all three, a fake vendor, an extra paycheck, or a changed bank account can go unnoticed for a long time.</p>
+<h2>Making it work with ten people</h2>
+<p>Large companies split these roles across departments. A small business does not have departments. Here is how I would handle it with a lean team.</p>
+<h3>The owner takes the review role</h3>
+<p>If you cannot separate duties among employees, the owner becomes the control. That means:</p>
+<ul><li><strong>Read the bank statements yourself every month.</strong> Not a summary. The actual statement, including images of cleared checks if you write them. Look for payees you do not recognize.</li><li><strong>Review the vendor list and payroll register</strong> at least quarterly. New vendors and new employees are where fake ones hide.</li><li><strong>Approve changes to vendor bank details</strong> personally, after confirming by phone using a number you already have on file, not one in the email requesting the change.</li></ul>
+<h3>Split what you can</h3>
+<ul><li>The person who enters bills should not be the person who releases payments.</li><li>The person who processes payroll should not be the only one who can add employees or change pay rates.</li><li>The person who receives customer payments should not be the only one who reconciles receivables.</li><li>Your outside bookkeeper or CPA can perform the reconciliation if no one inside can.</li></ul>
+<h3>Use your bank's tools</h3>
+<p>Banks offer controls that do much of this work automatically. Ask yours about:</p>
+<ul><li><strong>Positive pay:</strong> you send the bank a list of checks you issued, and it flags any check presented that does not match. Many banks offer a version for ACH debits as well.</li><li><strong>Dual approval:</strong> payments above a dollar threshold require a second person to release them.</li><li><strong>User permissions:</strong> limit who can create payees, initiate wires, or change account settings.</li><li><strong>Alerts:</strong> notifications for large transactions, new payees, or changes to online banking users.</li></ul>
+<p>These features vary by bank and often carry a fee. For most businesses they cost less than one bad month.</p>
+<h3>Require vacations and cross-training</h3>
+<p>Some schemes need constant attention to stay hidden. When the person running a process is out for a week and someone else does the work, problems surface. Requiring time off, and having a second person trained on every financial task, is both a control and good business continuity.</p>
+<h3>Make it easy to speak up</h3>
+<p>Since tips are the most common way fraud is detected in the ACFE's research, give employees, customers, and vendors a simple way to raise concerns, and make clear there will be no retaliation for raising one in good faith.</p>
+<h2>A one-page control checklist</h2>
+<ul><li>Owner reviews bank and credit card statements monthly</li><li>Bills are entered and paid by different people, or the owner approves every payment</li><li>Vendor bank changes are verified by phone to a known number</li><li>Payroll changes require a second approval</li><li>Bank reconciliations are done monthly by someone who does not handle cash</li><li>Positive pay and dual approval are turned on where available</li><li>Every financial role has a trained backup</li><li>Employees take uninterrupted time off</li><li>There is a clear way to report concerns</li></ul>
+<h2>Controls protect good people</h2>
+<p>I think of controls the way I think of a good lock on a door. It is not an accusation against your neighbors. It removes temptation, it protects the people who handle money from suspicion, and it means that if something does go wrong, you find out in weeks instead of years. Stewardship of a business includes stewardship of the trust inside it.</p>
+<p>If you want help designing controls that fit the size of your team, <a href="https://calendly.com/ninomihilli">book an Executive Strategy Hour</a>.</p>
+<hr />
+<p><strong>Sources:</strong> <a href="https://www.acfe.com/fraud-resources/report-to-the-nations">ACFE — Occupational Fraud 2026: A Report to the Nations</a> · <a href="https://www.acfe.com/about-the-acfe/newsroom-for-media/press-releases/press-release-detail?s=occupational-fraud-2026-a-report-to-the-nations-pr">ACFE — Press release on the 2026 Report to the Nations</a> · <a href="https://www.acfe.com/about-the-acfe/newsroom-for-media/press-releases/press-release-detail?s=2024-Report-to-the-Nations">ACFE — Press release on the 2024 Report to the Nations</a> · <a href="https://acfepublic.s3.us-west-2.amazonaws.com/2022+Report+to+the+Nations.pdf">ACFE — Occupational Fraud 2022: A Report to the Nations</a></p></article>
+<div class="tags"><span class="tag">Internal Controls</span><span class="tag">Fraud Prevention</span><span class="tag">Risk Management</span></div>
+<div class="bio"><div class="av">NM</div>
+        <div><b>Nino Mihilli</b><p>Founder and operator from Phoenix, Arizona. Twenty years building and scaling businesses across staffing, telecom, insurance and software. Vice-Chairperson of the Salvation Army Kroc Center Phoenix advisory council. <a href="https://www.ninomihilli.com">www.ninomihilli.com</a></p></div></div>
+<div class="cta"><h2>Want a second set of eyes on your business?</h2><p>Book an Executive Strategy Hour: one focused hour on scaling, operations, cash flow, deals or technology, with written follow-up and action items.</p>
+      <a class="btn" href="https://calendly.com/ninomihilli">Book a Strategy Hour</a></div>
+      <a class="backlink" href="https://insights.ninomihilli.com/blog/">← All insights</a></div>
+</main>
+<footer><div class="foot">
+  <div>© 2026 Nino Mihilli · T47 Group · Phoenix, AZ</div>
+  <div><a href="https://www.ninomihilli.com/">ninomihilli.com</a> · <a href="https://calendly.com/ninomihilli">Strategy Hour</a> · <a href="https://t47group.com/">T47 Group</a> · <a href="https://www.linkedin.com/in/ninomihilli/">LinkedIn</a></div>
+</div></footer>
+</body>
+</html>
